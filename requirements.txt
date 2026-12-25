@@ -1,0 +1,1 @@
+# No third-party dependencies. Tested with CPython 3.12.16.
