@@ -1,0 +1,4 @@
+Source frozen parent b67c3486251cf6413708ad3740f67d9b643d1c4a; original scene JSONL SHA-256 9000fc57949d8a5a326500c3cdff7191eb1130f6a57b280598ed6c96cab170eb.
+Independent bitset audit: 180 originals and 47,853 modified grids matched; 360 layout and 18 subgroup summaries verified.
+Six tests passed: exhaustive 1,024 masks, 295 connected, 1,912 edited grids. A second complete run produced identical CSVs.
+Synthetic inputs only; no real building maps or new datasets.

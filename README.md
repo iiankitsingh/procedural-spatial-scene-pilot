@@ -7,6 +7,10 @@ An original CPU-only portfolio research artifact for Ankit Singh. Prepared with 
 
 ![Eight examples of generated held-out open and closed virtual layouts](results/samples.svg)
 
+### Follow-up research
+
+- [Single-cell perturbation sensitivity](single-cell-perturbation/README.md): 47,853 synthetic map corrections, independently verified by bitset oracle. Arbitrary cell changes often leave shortest routes intact, unlike the intentionally selected closure intervention.
+
 ### Research question
 
 How reliably can simple geometric path proposals and graph search determine a viable route in a generated indoor-like layout, especially when a single passage changes state or the topology differs from the development layouts?
