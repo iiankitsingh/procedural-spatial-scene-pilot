@@ -1,0 +1,5 @@
+CPython 3.12.16, NumPy 2.3.5, SciPy 1.17.0, Linux x86-64.
+6 focused unit tests passed. 360 path and independent graph cost audits, 180 official reference checks passed.
+Maximum discrepancy official 8.82e-08, oracle 9.09e-13, path 2.05e-12.
+All four output files byte identical on full deterministic replay, including local paths not packaged.
+All six source zip SHA256s checked. First individual-data host attempt returned transient 503, official host www retry succeeded.

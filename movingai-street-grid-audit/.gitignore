@@ -1,0 +1,7 @@
+data/*.zip
+all-*.zip
+__pycache__/
+fresh-results/
+replay/
+results/private_paths.csv
+.venv/

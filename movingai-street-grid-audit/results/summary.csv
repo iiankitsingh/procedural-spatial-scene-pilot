@@ -1,0 +1,5 @@
+map,cases,official_cost_passes,dijkstra_expansions,astar_expansions,astar_expansion_reduction_pct,four_neighbor_cost_higher,four_neighbor_mean_excess_pct,permissive_cost_lower,permissive_mean_reduction_pct
+Berlin_0_256,30,30,759558,151873,80.00508190,28,21.51825571,20,1.26829565
+Boston_0_256,30,30,803315,170092,78.82623877,28,25.56917877,22,0.77892697
+London_0_256,30,30,780246,220610,71.72558398,28,22.10026892,21,0.41331345
+POOLED,90,90,2343119,542575,76.84389909,84,23.06256780,63,0.82017869
