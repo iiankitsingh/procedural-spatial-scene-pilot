@@ -114,3 +114,7 @@ A next research step could introduce multiple loops and non-critical door pertur
 ### Follow-up: external street-grid pathfinding benchmark
 
 [Moving AI street-grid audit](movingai-street-grid-audit/README.md) compares four movement contracts across 90 fixed benchmark scenarios from three external grids. Corner-safe A* and Dijkstra match all 180 official reference checks; all 360 paths were independently validated. A* expanded 76.84% fewer states than Dijkstra under the same movement contract and tie rule. Six tests and exact aggregate Mac replay passed. No runtime, navigation, or safety claim; original maps and paths are not redistributed.
+
+### Follow-up: turn-dependent virtual graph objectives
+
+[Turn-objective audit](turn-objective-audit/README.md) evaluates 360 original synthetic grids and 1,024 exhaustive toy masks. Lexicographic shortest routes reduced turns on 55/140 reachable held-out grids without increasing length; independent orientation-expanded graph oracle confirmed all 5,536 weighted comparisons. Seven tests and exact Mac replay passed. Pure virtual graph-state modeling; no real navigation, robotic control, safety, or accessibility claim.

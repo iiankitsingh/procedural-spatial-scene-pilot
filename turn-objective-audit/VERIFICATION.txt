@@ -1,0 +1,7 @@
+7 unit tests pass.
+Independent audit:
+original_routes.csv: 360 grids, 3600 route records, 1800 returned paths validated, 1440 independent weighted sparse-oracle comparisons; lex DAG exact; prior BFS verified=True
+exhaustive_routes.csv: 1024 grids, 10240 route records, 2950 returned paths validated, 4096 independent weighted sparse-oracle comparisons; lex DAG exact
+Two deterministic runs:
+original_routes.csv: OK
+exhaustive_routes.csv: OK
