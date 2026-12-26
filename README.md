@@ -101,6 +101,7 @@ Evidence:
 - `scenes.py`: deterministic layout generator; `evaluate.py`: four planners, independent oracle and metrics.
 - `results/scenes.jsonl`: 360 complete labeled-by-construction virtual scene inputs, including pair IDs, grid strings, objects, doors, endpoints, regimes, seeds and fingerprints. Oracle distances are calculated independently during evaluation, not included as model inputs.
 - `results/evaluations.csv`: each method-scene result, actual path as JSON, valid/optimal flags, path length and oracle distance, work counts where applicable.
+- [Optional external route proposal scorer](EXTERNAL-SCORER.md): strict JSONL submissions scored against the frozen public fictional grids; independent shortest-distance oracle, explicit absence/invalid statuses and input fingerprints. No frozen results are changed.
 - `results/summary.json`: stratified outcome counts, conditional length ratios and expansion means.
 - `render_samples.py`, `results/samples.svg` and `results/samples.png`: four predefined held-out open/closed scene pairs; blue line is actual A* path.
 - `test_study.py`: regression validation and deterministic independent replay.
